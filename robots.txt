@@ -8,4 +8,4 @@ Disallow: /
 User-agent: CCBot
 Disallow: /
 
-Sitemap: https://www.jsfederici.com/sitemap.xml
+Sitemap: https://jsfederici.com/sitemap.xml
