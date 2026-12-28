@@ -112,7 +112,7 @@
     .form-error{display:none;color:#9a3b2f;font-size:0.9rem;margin-top:4px;}
     .form-error.show{display:block;}
 
-    /* ── UPLOAD / DROPBOX ── */
+    /* ── PROJECT FILE SHARING ── */
     .upload-section{display:grid;grid-template-columns:1.4fr 2fr;gap:0 60px;align-items:start;}
     .upload-aside .label{margin-bottom:14px;}
     .upload-aside p{font-size:0.93rem;color:var(--dust);line-height:1.8;max-width:300px;}
@@ -291,7 +291,7 @@
             </div>
 
             <div class="field">
-              <label class="field-label" for="f-link" data-i18n="f_link">Link a un riferimento (facoltativo)</label>
+              <label class="field-label" for="f-link" data-i18n="f_link">Link al progetto o a un riferimento (facoltativo)</label>
               <input type="url" id="f-link" name="link-riferimento" placeholder="https://">
             </div>
 
@@ -324,19 +324,19 @@
       <div class="upload-section">
         <div class="upload-aside">
           <span class="label" data-i18n="upload_aside_label">Inviami un progetto</span>
-          <p class="t-it">Per stems, sessioni, demo o qualsiasi file pesante. Caricamento sicuro e privato.</p>
-          <p class="t-en" style="display:none;">For stems, sessions, demos or any heavy file. Secure and private upload.</p>
+          <p class="t-it">Per stems, sessioni, demo e altri file pesanti. Condivisione privata tramite Google Drive.</p>
+          <p class="t-en" style="display:none;">For stems, sessions, demos and other large files. Private sharing via Google Drive.</p>
         </div>
 
         <div class="upload-card">
-          <h3 class="t-it">Carica i tuoi file</h3>
-          <h3 class="t-en" style="display:none;">Upload your files</h3>
-          <p class="t-it">Trascina o seleziona i tuoi file in totale sicurezza. Arrivano direttamente nel mio archivio di lavoro: nessun limite di peso, niente account da creare per te.</p>
-          <p class="t-en" style="display:none;">Drop or select your files securely. They land straight in my working archive: no size limit, no account needed on your end.</p>
-          <p class="upload-note t-it" style="margin-top:-4px;">Ti verrà chiesto di inserire il tuo nome così posso ricondurre i file al tuo progetto.</p>
-          <p class="upload-note t-en" style="display:none;margin-top:-4px;">You'll be asked to enter your name so I can connect the files to your project.</p>
-          <a href="https://www.dropbox.com/request/ysopcncj0pe7w4y2je7r" target="_blank" rel="noopener" class="upload-btn">
-            <span data-i18n="upload_btn">Apri lo spazio di caricamento &nbsp;→</span>
+          <h3 class="t-it">Condividi i tuoi file</h3>
+          <h3 class="t-en" style="display:none;">Share your files</h3>
+          <p class="t-it">Carica i file sul tuo Google Drive e inserisci il link alla cartella o all’archivio nel modulo qui sopra. Se preferisci, contattami per concordare una modalità di invio.</p>
+          <p class="t-en" style="display:none;">Upload your files to your Google Drive and paste the folder or archive link into the form above. Alternatively, contact me to arrange a transfer.</p>
+          <p class="upload-note t-it" style="margin-top:-4px;">Mantieni l’accesso limitato: ti confermerò l’indirizzo Google a cui concedere l’accesso. Indica sempre il nome del progetto.</p>
+          <p class="upload-note t-en" style="display:none;margin-top:-4px;">Keep access restricted: I’ll confirm the Google account to share with. Always include your project name.</p>
+          <a href="#f-link" class="upload-btn">
+            <span data-i18n="upload_btn">Invia il link al progetto &nbsp;→</span>
           </a>
           <p class="upload-note t-it">I file vengono trattati in modo privato e confidenziale.</p>
           <p class="upload-note t-en" style="display:none;">Files are handled privately and confidentially.</p>
@@ -382,13 +382,13 @@ var I18N = {
   opt_1m:   { it: "Entro un mese", en: "Within a month" },
   opt_3m:   { it: "1-3 mesi", en: "1-3 months" },
   opt_info: { it: "Nessuna fretta / informazioni", en: "No rush / just info" },
-  f_link:   { it: "Link a un riferimento (facoltativo)", en: "Reference link (optional)" },
+  f_link:   { it: "Link al progetto o a un riferimento (facoltativo)", en: "Project or reference link (optional)" },
   f_msg:    { it: "Il tuo messaggio", en: "Your message" },
   form_submit: { it: "Invia il messaggio", en: "Send message" },
   form_err: { it: "Qualcosa è andato storto. Riprova o scrivimi a hello@jsfederici.com", en: "Something went wrong. Try again or email hello@jsfederici.com" },
   success_title: { it: "Ricevuto, grazie.", en: "Got it, thank you." },
   upload_aside_label: { it: "Inviami un progetto", en: "Send a project" },
-  upload_btn: { it: "Apri lo spazio di caricamento &nbsp;→", en: "Open the upload space &nbsp;→" },
+  upload_btn: { it: "Invia il link al progetto &nbsp;→", en: "Send your project link &nbsp;→" },
   footer_rights: { it: "© 2026 Jacopo Sam Federici. Tutti i diritti riservati.", en: "© 2026 Jacopo Sam Federici. All rights reserved." }
 };
 
